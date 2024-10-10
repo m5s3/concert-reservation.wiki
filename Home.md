@@ -1,1 +1,1 @@
-- API 명세서(https://github.com/m5s3/consert-reservation/wiki/API-명세서)
+- [API 명세서](https://github.com/m5s3/consert-reservation/wiki/API-명세서)
