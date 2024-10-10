@@ -6,3 +6,8 @@ API 명세서
   - [예약 가능 날짜 조회](https://github.com/m5s3/consert-reservation/wiki/예약-가능-날짜-조회)
   - [예약 가능 좌석 조회](https://github.com/m5s3/consert-reservation/wiki/예약-가능-좌석-조회)
   - [좌석 예약](https://github.com/m5s3/consert-reservation/wiki/좌석-예약)
+- 잔액 API
+  - [잔액 조회](https://github.com/m5s3/consert-reservation/wiki/잔액-조회)
+  - [잔액 충전](https://github.com/m5s3/consert-reservation/wiki/잔액-충전)
+- 결제 API
+  - [결제](https://github.com/m5s3/consert-reservation/wiki/결제)
